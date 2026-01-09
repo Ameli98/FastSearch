@@ -37,7 +37,7 @@ In this specific scenario, the **Single-threaded** version was slightly faster t
 
 ## 🛠 Project Structure
 * `main.cpp`: Multi-threaded implementation with `std::condition_variable`.
-* `test.cpp`: Single-threaded baseline for benchmarking.
+* `single.cpp`: Single-threaded baseline for benchmarking.
 * `Timer.h`: RAII-based timing utility.
 * `CMakeLists.txt`: Modular build system.
 
