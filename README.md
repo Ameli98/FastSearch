@@ -9,6 +9,12 @@ A high-performance C++ command-line tool designed for searching text patterns wi
 * **Modern C++**: Leverages C++17 features like `std::filesystem` for robust cross-platform directory traversal.
 * **Resource Management**: Custom `Timer.h` utility using RAII for precise execution timing.
 
+## Design Overview
+FastSearch uses a producer–consumer architecture.
+The producer traverses the directory tree and pushes file paths into a shared queue,
+while multiple consumer threads read files and perform pattern matching.
+
+
 ---
 
 ## 📊 Performance Benchmarking
